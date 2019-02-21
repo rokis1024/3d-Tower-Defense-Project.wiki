@@ -1,1 +1,4 @@
-Informacija apie "3d Tower Defence" žaidimą!
+## Informacija apie "Bokštų gynyba" žaidimą
+
+### Aprašas
+Lokalus dviejų žaidėjų bokštų gynybos ("tower defense") tipo žaidimas. Abu žaidėjai turi savo žemėlapio pusę, kurią turi ginti, tai yra tipinis gynybos žaidimas, reikia apsiginti nuo ateinančių priešų, statyti, tobulinti savo bokštus gynybai. Taip pat asmenys gali papildomai siųsti savo varžovui karius. Pralaimi žaidėjas netekęs visų savo gyvybių.
